@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Invitation 💌</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Password Screen -->
+    <div class="screen" id="passwordScreen">
+        <div class="card">
+            <h1>💌 A Special Invitation</h1>
+            <p>Masera, enter the password to open your invitation.</p>
+
+            <input type="password" id="passwordInput"
+                   placeholder="Enter password">
+
+            <button onclick="unlockWebsite()">Unlock Invitation</button>
+
+            <p id="passwordMessage"></p>
+        </div>
+    </div>
+
+    <!-- Main Invitation Screen -->
+    <div class="screen hidden" id="invitationScreen">
+        <div class="card">
+            <div class="heart">❤️</div>
+            <img src="WhatsApp Image.jpg.jpeg" class="img" alt="Masera Khodani" style="width: 250px; height: 250px; border-radius: 50%; margin-bottom: 20px;">
+            <h1>Masera Khodani</h1>
+
+            <h2>Can we please go out on a date? 🥹</h2>
+
+            <p>
+                I would really love to spend some time with you
+                and make beautiful memories together.
+            </p>
+
+            <div class="buttons">
+                <button class="yesButton" onclick="sayYes()">Yes 💖</button>
+                <button class="noButton" onclick="sayNo()">No 🙈</button>
+            </div>
+
+            <p id="answerMessage"></p>
+        </div>
+    </div>
+
+    <!-- Location Selection Screen -->
+    <div class="screen hidden" id="locationScreen">
+        <div class="card">
+            <h1>Yay! ❤️</h1>
+
+            <h2>Where would you like us to go?</h2>
+
+            <p>Choose your preferred location:</p>
+
+            <div class="locationButtons">
+                <button onclick="chooseLocation('Thavhani Mall')">
+                    Thavhani Mall 🛍️
+                </button>
+
+                <button onclick="chooseLocation('Mphephu Plaza')">
+                    Mphephu Plaza 🛍️
+                </button>
+
+                <button onclick="chooseLocation('Biyaba')">
+                    Biyaba 🌸
+                </button>
+            </div>
+
+            <p id="locationMessage"></p>
+        </div>
+    </div>
+
+    <!-- Restaurant Selection Screen -->
+    <div class="screen hidden" id="restaurantScreen">
+        <div class="card">
+            <h1>🍽️ Date Restaurant</h1>
+
+            <h2 id="selectedLocation"></h2>
+
+            <p>Choose where you would like us to eat:</p>
+
+            <div id="restaurantOptions"></div>
+
+            <p id="restaurantMessage"></p>
+
+            <button class="backButton" onclick="goBack()">
+                Go Back
+            </button>
+        </div>
+    </div>
+
+    <!-- Final Screen -->
+    <div class="screen hidden" id="finalScreen">
+        <div class="card">
+            <h1>It's a Date! ❤️</h1>
+
+            <h2 id="finalChoice"></h2>
+
+            <p>
+                I can't wait to spend some time with you,
+                share some food, laugh and make memories.
+            </p>
+
+            <div class="heart">💕</div>
+
+            <p>Thank you for choosing me for this date!</p>
+        </div>
+    </div>
+
+    <!-- Connect the JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

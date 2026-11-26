@@ -1,0 +1,210 @@
+
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffdde8, #ffc0cb, #ffe6f0);
+    min-height: 100vh;
+    color: #6b1837;
+}
+
+/* Screen layout */
+.screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Hide screens when not being used */
+.hidden {
+    display: none !important;
+}
+
+/* Card design */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(160, 50, 90, 0.2);
+    animation: appear 0.6s ease;
+}
+
+h1 {
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #8e2450;
+    font-size: 22px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Password input */
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 2px solid #ffb6c1;
+    border-radius: 12px;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+}
+
+input:focus {
+    border-color: #d6336c;
+}
+
+/* General button styling */
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 12px;
+    background: #d6336c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #ad2453;
+}
+
+/* Yes and No buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.yesButton {
+    background: #28a745;
+}
+
+.yesButton:hover {
+    background: #218838;
+}
+
+.noButton {
+    background: #777;
+}
+
+.noButton:hover {
+    background: #555;
+}
+
+/* Location buttons */
+.locationButtons {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.locationButtons button {
+    width: 100%;
+    background: #e75480;
+}
+
+.locationButtons button:hover {
+    background: #c93665;
+}
+
+/* Restaurant options */
+.restaurantButton {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    background: #ff8fab;
+    color: #5c1633;
+}
+
+.restaurantButton:hover {
+    background: #fb6f92;
+}
+
+/* Back button */
+.backButton {
+    background: #777;
+}
+
+/* Heart decoration */
+.heart {
+    font-size: 55px;
+    margin: 10px;
+    animation: heartbeat 1.5s infinite;
+}
+
+/* Messages */
+#passwordMessage,
+#answerMessage,
+#locationMessage,
+#restaurantMessage {
+    color: #d6336c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Animation */
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}
